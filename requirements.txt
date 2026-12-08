@@ -1,0 +1,19 @@
+albumentations==2.0.8
+matplotlib==3.10.0
+lightly==1.5.22
+mmengine>=0.8.3,<1.0.0
+mmcv @ https://download.openmmlab.com/mmcv/dist/cu121/torch2.4.0/mmcv-2.2.0-cp311-cp311-manylinux1_x86_64.whl
+numpy==2.0.1
+opencv-python==4.11.0.86
+onnx==1.20.1
+onnxruntime==1.23.2
+pytorch_lightning==2.5.5
+scikit-learn==1.7.1
+tifffile==2025.5.10
+timm==1.0.20
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+umap-learn==0.5.9.post2
+wandb==0.30.0
+xgboost==3.2.0
